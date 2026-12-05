@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivamtiwari.cloudknowledge.in/sitemap.xml
